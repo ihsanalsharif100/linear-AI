@@ -1,1 +1,46 @@
 # liner-ai
+this is a simple single ai neuron program that predicts the result of a liner math equation
+
+# How it works
+1. imports tourch
+"""
+import torch
+from torch import nn
+"""
+this part imports the needed liberys
+2. math function
+"""
+def math(x):
+    return x * 2 / 7 
+"""
+this part is the equation it could be any liner equstion
+3. setting up the trenning data
+"""
+x = torch.linspace(-5, 5, 1000).unsqueeze(1)
+y = math(x)
+"""
+in here x is a list of 1000 numbers between -5 and 5
+y is the x list but after the equation has been done to the entire list
+4. trening
+"""
+for epoch in range(length):
+    loss = nn.functional.mse_loss(model(x), y)
+    optimizer.zero_grad()
+    loss.backward()
+    optimizer.step()
+"""
+this trens the ai
+6. left out parts
+"""
+print(f"w = {model.weight.item():.3f}, b = {model.bias.item():.3f}")#this line isn't importent
+
+with torch.no_grad():#this just prints the ai's answer for 10 could be changed to anything
+print(model(torch.tensor([[10.0]])).item())
+
+if(epoch == length-1):#this part just asks the user for input to test the ai it could be moved to run after the loop
+  x = float(input("chose a number:"))
+  y = math(x)
+  print(f"the correct answer is {y}")
+  with torch.no_grad():
+    answer = model(torch.tensor([[x]])).item()
+"""
