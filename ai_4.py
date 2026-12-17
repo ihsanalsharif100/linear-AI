@@ -4,7 +4,7 @@ from torch import nn
 def math(x):
     return x * 2 / 7 
 
-x = torch.linspace(-5, 5, 1000).unsqueeze(1)   # shape (100, 1)
+x = torch.linspace(-5, 5, 1000).unsqueeze(1)
 y = math(x)
 
 model = nn.Linear(1, 1)
