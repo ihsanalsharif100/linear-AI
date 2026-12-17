@@ -3,7 +3,7 @@ this is a simple single ai neuron program that predicts the result of a liner ma
 
 # How it works
 1. imports tourch
-"""
+"""python
 import torch
 from torch import nn
 """
