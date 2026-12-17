@@ -1,6 +1,8 @@
 import torch
 from torch import nn
 
+length = 1000 #the length of the trenning
+
 def math(x):
     return x * 2 / 7 
 
@@ -10,7 +12,7 @@ y = math(x)
 model = nn.Linear(1, 1)
 optimizer = torch.optim.SGD(model.parameters(), lr=0.05)
 
-for epoch in range(1000):
+for epoch in range(length):
     loss = nn.functional.mse_loss(model(x), y)
     optimizer.zero_grad()
     loss.backward()
@@ -20,7 +22,7 @@ for epoch in range(1000):
     with torch.no_grad():
         print(model(torch.tensor([[10.0]])).item())
 
-    if(epoch == 999):
+    if(epoch == length-1):
         x = float(input("chose a number:"))
         y = math(x)
         print(f"the correct answer is {y}")
