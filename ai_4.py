@@ -23,7 +23,7 @@ for epoch in range(length):
         print(model(torch.tensor([[10.0]])).item())
 
     if(epoch == length-1):
-        x = float(input("chose a number:"))
+        x = float(input("choose a number:"))
         y = math(x)
         print(f"the correct answer is {y}")
         with torch.no_grad():
