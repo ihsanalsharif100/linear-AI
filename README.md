@@ -36,6 +36,10 @@ this trains the ai
 
 5. left out parts
 ```python
+length = 1000 #the length of the trenning
+```
+this is the 4th line of code and it's explained by the comment
+```python
 print(f"w = {model.weight.item():.3f}, b = {model.bias.item():.3f}")#this line isn't important
 
 with torch.no_grad():#this just prints the ai's answer for 10 could be changed to anything
